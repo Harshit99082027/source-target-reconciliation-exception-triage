@@ -1,0 +1,5 @@
+break_type,records,abs_diff,pct_of_source
+Matched,14403,0.0,96.02
+Missing in source,95,37627486.35,0.63
+Missing in target,180,87354363.15,1.2
+Value break,417,2941077.53,2.78
